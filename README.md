@@ -310,7 +310,7 @@ III) Handwriting Detection
 
 IV) Object Detection Using MobileNet-SSD
 
-<img width="407" height="502" alt="image" src="https://github.com/user-attachments/assets/d57080ba-f1cd-4c09-b4fc-b7e086036911" />
+<img width="578" height="477" alt="image" src="https://github.com/user-attachments/assets/45e01d0e-4743-4465-871f-3681e9bd3fe1" />
 
 V) Canny Edge Detection
 
